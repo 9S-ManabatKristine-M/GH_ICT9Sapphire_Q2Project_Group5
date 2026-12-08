@@ -1,0 +1,45 @@
+#navbar{
+    box-shadow: 0px 20px 69px 12px rgba(0, 0, 0, 0.50);
+}
+.navbar-brand{
+    width: 80px;
+}
+#searchform{
+    margin-left: auto;
+}
+.hero{
+    background-image: url(obmcgh.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero-section{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 150px;
+    color: white;
+    text-align: center;
+}
+#welcome{
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    margin: 100px;
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.30);
+}
+#welcometitle{
+    border-radius: 20px;
+}
+#advancing{
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    margin: 100px;
+    box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.30);
+}
+#advancingtitle{
+    border-radius: 20px;
+}
+footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0px 45px 50px 40px rgba(0, 0, 0, 0.30);
+}
