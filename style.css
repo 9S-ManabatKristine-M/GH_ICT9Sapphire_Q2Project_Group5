@@ -44,6 +44,9 @@ a{
             align-items: center;
             padding: 20px;
         }
+img{
+     height: 80px;
+}
 .footer {
   left: 0;
   bottom: 0;
